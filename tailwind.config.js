@@ -1,0 +1,107 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        primary: {
+          50:  '#f5f3ff',
+          100: '#eeddff',
+          200: '#ddd6fe',
+          300: '#c7d2fe',
+          400: '#818cf8',
+          500: '#6366f1',
+          600: '#4f46e5',
+          700: '#4338ca',
+          800: '#3730a3',
+          900: '#312e81',
+          950: '#0b1329',
+        },
+        accent: {
+          50:  '#fdf3ff',
+          100: '#f8e4ff',
+          200: '#f1ccff',
+          300: '#e6a5ff',
+          400: '#d571ff',
+          500: '#c246f5',
+          600: '#a828d8',
+          700: '#8c1eb3',
+          800: '#741c92',
+          900: '#5f1b77',
+          950: '#3e0752',
+        },
+        slate: {
+          50:  '#f0f4f8',
+          100: '#d9e2ec',
+          200: '#bcccdc',
+          300: '#9fb3c8',
+          400: '#829ab1',
+          500: '#627d98',
+          600: '#486581',
+          700: '#334e68',
+          800: '#243b53',
+          900: '#102a43',
+          950: '#07111f',
+        },
+      },
+      fontFamily: {
+        sans: ['Plus Jakarta Sans', 'Inter', 'system-ui', 'sans-serif'],
+        display: ['Playfair Display', 'Georgia', 'serif'],
+      },
+      boxShadow: {
+        'soft':    '0 2px 16px rgba(0,0,0,0.06)',
+        'card':    '0 8px 32px rgba(0,0,0,0.10)',
+        'hover':   '0 20px 48px rgba(0,0,0,0.16)',
+        'glow':    '0 0 32px rgba(99, 102, 241, 0.40)',
+        'glow-lg': '0 0 56px rgba(99, 102, 241, 0.30)',
+        'accent':  '0 0 32px rgba(194,70,245,0.30)',
+        'inner-sm':'inset 0 1px 3px rgba(0,0,0,0.08)',
+      },
+      backgroundImage: {
+        'hero-gradient':   'linear-gradient(135deg, #0b1329 0%, #1e3a8a 45%, #0f172a 100%)',
+        'card-gradient':   'linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.02) 100%)',
+        'accent-gradient': 'linear-gradient(135deg, #c246f5 0%, #8c1eb3 100%)',
+        'teal-gradient':   'linear-gradient(135deg, #6366f1 0%, #4f46e5 100%)',
+        'dark-gradient':   'linear-gradient(180deg, #102a43 0%, #07111f 100%)',
+      },
+      animation: {
+        'float':      'float 7s ease-in-out infinite',
+        'float-slow': 'float 10s ease-in-out infinite',
+        'pulse-glow': 'pulseGlow 3s ease-in-out infinite',
+        'spin-slow':  'spin 20s linear infinite',
+        'slide-up':   'slideUp 0.6s ease forwards',
+        'fade-in':    'fadeIn 0.5s ease forwards',
+        'shimmer':    'shimmer 2.5s infinite',
+      },
+      keyframes: {
+        float: {
+          '0%,100%': { transform: 'translateY(0px) rotate(0deg)' },
+          '33%':     { transform: 'translateY(-18px) rotate(1deg)' },
+          '66%':     { transform: 'translateY(-8px) rotate(-1deg)' },
+        },
+        pulseGlow: {
+          '0%,100%': { opacity: '0.6', transform: 'scale(1)' },
+          '50%':     { opacity: '1',   transform: 'scale(1.05)' },
+        },
+        slideUp: {
+          from: { opacity: '0', transform: 'translateY(40px)' },
+          to:   { opacity: '1', transform: 'translateY(0)' },
+        },
+        fadeIn: {
+          from: { opacity: '0' },
+          to:   { opacity: '1' },
+        },
+        shimmer: {
+          '0%':   { backgroundPosition: '-200% center' },
+          '100%': { backgroundPosition: '200% center' },
+        },
+      },
+      backdropBlur: { xs: '2px' },
+      borderRadius: { '4xl': '2rem', '5xl': '2.5rem' },
+    },
+  },
+  plugins: [],
+}
